@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://trinai30-lb.hf.space/$1"
+    }
+  ]
+}
